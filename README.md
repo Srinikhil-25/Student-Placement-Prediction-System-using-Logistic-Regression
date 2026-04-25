@@ -84,6 +84,27 @@ The model demonstrates good performance in predicting student placement outcomes
 Graphical visualizations including accuracy comparison, confusion matrix heatmap, feature importance, and ROC curve help in understanding model behavior and performance.
 
 ---
+## Screenshots
+
+### Model Output
+![Output](output1.png)
+
+### Additional Output
+![Output](output2.png)
+
+### Accuracy Graph
+![Accuracy](graph-1.png)
+
+### Additional Graph
+![Graph](graph-2.png)
+
+### Confusion Matrix
+![Confusion Matrix](cm-1.png)
+
+### Feature Importance / Plot
+![Plot](fig1.png)
+
+---
 
 ## Future Enhancements
 - Use larger and real-world datasets  
